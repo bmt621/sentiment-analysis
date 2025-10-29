@@ -92,7 +92,7 @@ Visit `http://localhost:8000/docs` for Swagger UI documentation with interactive
 ## Model Details
 
 - **Base Model**: Gemma-7B
-- **Fine-tuned Model**: [bmt621/gemma-sentiment](https://huggingface.co/bmt621/gemma-sentiment)
+- **Fine-tuned Model**: [bmt621/gemma-sentiment](https://huggingface.co/bm621/gemma-sentiment/tree/main)
 - **Quantization**: 4-bit (NF4)
 - **Task**: Sentiment Classification (positive, neutral, negative)
 
